@@ -12,7 +12,7 @@ business process automation, application development and software testing.
 
 ## 🛠️ Technologies & Tools
 
-[![Tools](https://skillicons.dev/icons?i=react,nodejs,html,css,tailwind,vite,mongodb,mysql,git,github,figma,linux&perline=6)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=react,nodejs,html,css,tailwind,vite,mongodb,mysql,git,github,figma,linux&perline=12)](https://skillicons.dev)
 
 ![WEBCON BPS](https://img.shields.io/badge/WEBCON_BPS-00599C?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
